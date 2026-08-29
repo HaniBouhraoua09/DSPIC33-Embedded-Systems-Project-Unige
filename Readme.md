@@ -5,7 +5,7 @@ Firmware for a four-wheeled autonomous buggy built around the **dsPIC33EP512MU81
 The buggy is teleoperated over a serial link from a PC, streams continuous telemetry back, and autonomously avoids obstacles detected by an infrared distance sensor.
 
 ---
-
+ 
 ## What the system does
 
 The firmware implements three operating states (Halted / Moving / Obstacle Avoidance) controlled by the user button RE8 on the Clicker 2 and by the IR sensor. While running, the buggy:
